@@ -90299,14 +90299,14 @@ var $async$$0=A.h(function(a,b){if(a===1){p.push(b)
 s=q}for(;;)switch(s){case 0:q=3
 n="version_report_"+o.a
 m=B.c.aE(new A.bI(Date.now(),0,!1).oX().nc(),0,10)
-l=A.t(m)+":44"
+l=A.t(m)+":46"
 k=o.b
 j=A.av(k.a.h(0,n))
 i=l
 s=(j==null?i!=null:j!==i)?6:7
 break
 case 6:s=8
-return A.d(o.c.$2("report_app_version",A.W(["p_version","3.0.5","p_build",44,"p_platform","web"],t.N,t.z)).pV(B.u4),$async$$0)
+return A.d(o.c.$2("report_app_version",A.W(["p_version","3.0.7","p_build",46,"p_platform","web"],t.N,t.z)).pV(B.u4),$async$$0)
 case 8:s=9
 return A.d(k.jd("String",n,l),$async$$0)
 case 9:case 7:q=1
@@ -90378,7 +90378,7 @@ B.b.ac(m.y)
 m.z=!1
 $.a9.p4$.push(new A.bTP(m,j))}r=m.a.d
 k=s.gn()
-r=(k==null?l:k.a)===!0?A.x6(!1,A.dP(l,l,A.bR(A.aX(A.c([A.x($.m().gagX(),l,l,l,l,l,l,l,l,l,l),A.cg(A.x($.m().gahs(),l,l,l,l,l,l,l,l,l,l),l,new A.bTQ(m),l),A.cg(A.x($.m().gDg(),l,l,l,l,l,l,l,l,l,l),l,new A.bTR(m),l)],t.p),B.m,B.l,B.P,0,B.x),l,l),l,!1,!1,l),l,t.z):new A.ati(A.cNL(s,new A.bTS(),t.oL,t.S),44,r,new A.bTT(),l)
+r=(k==null?l:k.a)===!0?A.x6(!1,A.dP(l,l,A.bR(A.aX(A.c([A.x($.m().gagX(),l,l,l,l,l,l,l,l,l,l),A.cg(A.x($.m().gahs(),l,l,l,l,l,l,l,l,l,l),l,new A.bTQ(m),l),A.cg(A.x($.m().gDg(),l,l,l,l,l,l,l,l,l,l),l,new A.bTR(m),l)],t.p),B.m,B.l,B.P,0,B.x),l,l),l,!1,!1,l),l,t.z):new A.ati(A.cNL(s,new A.bTS(),t.oL,t.S),46,r,new A.bTT(),l)
 k=t.p
 q=A.c([r],k)
 p=m.y
@@ -90386,7 +90386,7 @@ o=!1
 if(p.length!==0){n=s.gn()
 if((n==null?l:n.a)!==!0){o=s.gn()
 o=o==null?l:o.b
-o=(o==null?0:o)<=44}}if(o){o=A.x(A.ap(B.b.gag(p).h(0,"title")),l,l,l,l,l,l,l,l,l,l)
+o=(o==null?0:o)<=46}}if(o){o=A.x(A.ap(B.b.gag(p).h(0,"title")),l,l,l,l,l,l,l,l,l,l)
 p=A.i3(A.x(A.ap(B.b.gag(p).h(0,"body")),l,l,l,l,l,l,l,l,l,l),B.n,l,B.D,l,l,B.T)
 q.push(A.x7(0,A.fj(!1,B.C,!0,l,A.bR(A.hz(A.c([A.cg(A.x($.m().gOg(),l,l,l,l,l,l,l,l,l,l),l,new A.bTU(m,j),l)],k),l,p,l,o),l,l),B.k,B.as,0,l,l,l,l,l,B.cp),0,0))}return new A.bu(B.a9,l,B.b6,B.n,q,l)}}
 A.bTV.prototype={
@@ -90928,7 +90928,7 @@ h.push(new A.aeU(m,$.m().gZ6(),new A.bUq(c,m),b))}return h
 case 5:s=A.x($.m().gahk(),b,b,b,b,b,b,b,b,b,b)
 s=A.cd(!1,b,b,b,!0,b,b,b,!0,b,b,B.alS,b,b,b,b,b,!1,b,b,b,b,b,A.xo("https://eqfbmsqblwugvwvwcjfb.supabase.co",b),b,s,b,b,b)
 q=A.x($.m().gH7(),b,b,b,b,b,b,b,b,b,b)
-q=A.cd(!1,b,b,b,!0,b,b,b,!0,b,b,B.alQ,b,b,b,b,b,!1,b,b,b,b,b,A.x("3.0.5 / 44",b,b,b,b,b,b,b,b,b,b),b,q,b,b,b)
+q=A.cd(!1,b,b,b,!0,b,b,b,!0,b,b,B.alQ,b,b,b,b,b,!1,b,b,b,b,b,A.x("3.0.7 / 46",b,b,b,b,b,b,b,b,b,b),b,q,b,b,b)
 p=A.x($.m().gH6(),b,b,b,b,b,b,b,b,b,b)
 n=c.ch
 p=A.cd(!1,b,b,b,!0,b,b,b,!0,b,b,B.alP,b,b,b,b,b,!1,b,b,b,b,b,A.xo(n==null?"":n,b),b,p,b,b,b)
@@ -97319,7 +97319,7 @@ i=(i==null?0:i)>0?"\u25cf":a1
 c.push(new A.eL(A.c([a2,new A.ag(B.hn,k,a1),new A.nB(B.dXm,B.n5,j,i,new A.bA0(a3),a1),new A.nB(B.dX1,B.n5,$.m().gaqd(),a1,new A.bA1(),a1),new A.nB(B.dXa,B.n5,$.m().gaox(),a1,new A.bA2(),a1),new A.nB(B.JH,B.awa,$.m().gXR(),a1,new A.bA3(a3),a1),A.cd(!1,a1,a1,a1,!0,a1,a1,a1,!0,a1,a1,B.dXC,a1,a1,a1,a1,new A.bA4(a3,a4),!1,a1,a1,a1,a1,a1,a1,a1,A.x($.m().gagD(),a1,a1,a1,a1,a1,a1,A.H(a3).ok.y.bb(B.b4),a1,a1,a1),a1,a1,a1),A.cd(!1,a1,a1,a1,!0,a1,a1,a1,!0,a1,a1,B.dXF,a1,a1,a1,a1,new A.bA5(a0,a3,a4),!1,a1,a1,a1,a1,a1,a1,a1,A.x($.m().gDg(),a1,a1,a1,a1,a1,a1,A.H(a3).ok.y.bb(B.b4),a1,a1,a1),a1,a1,a1)],l),a1,a1))
 c.push(B.dH)
 a2=n===B.wi?" \xb7 "+$.m().gagP():""
-c.push(new A.Y8(A.x("BuzzYou 3.0.5"+a2,a1,a1,a1,a1,a1,a1,A.H(a3).ok.Q.bb(f),B.aq,a1,a1),new A.bA6(a3),a1))
+c.push(new A.Y8(A.x("BuzzYou 3.0.7"+a2,a1,a1,a1,a1,a1,a1,A.H(a3).ok.Q.bb(f),B.aq,a1,a1),new A.bA6(a3),a1))
 c.push(B.FE)
 c.push(A.x($.m().gamg(),a1,a1,a1,a1,a1,a1,A.H(a3).ok.Q.qq(f,11),B.aq,a1,a1))
 return A.dP(m,a1,A.eP(c,B.qm,a1,a1,B.T,!1),a1,!1,!1,a1)}}
@@ -97820,7 +97820,7 @@ k(){this.gWv().k()
 this.b2F()},
 v(a){var s=null,r=t.u.a(A.H(a).c.h(0,A.b2(t.W)))
 r.toString
-return A.dP(s,s,new A.zM(A.ci(!0,A.aX(A.c([B.ezw,new A.vE("assets/logo/"+this.gb5().ai($.l7(),t.RY).c.a+".webp",168,!0,s),B.ezb,A.x("BuzzYou",s,s,s,s,s,s,A.H(a).ok.a,s,s,s),B.dG,A.x($.m().gaqa(),s,s,s,s,s,s,A.H(a).ok.y.bb(r.x),s,s,s),B.ezx,new A.ay(84,s,A.le(A.bx(2),A.f6(this.gWv(),new A.caO(this,r),s),B.aL),s),B.eQ,A.x($.m().arw(B.c.aE("3.0.5",0,3)),s,s,s,s,s,s,A.H(a).ok.Q.bb(r.y),s,s,s),B.FD],t.p),B.m,B.l,B.u,0,B.x),!0,B.y,!0,!0),B.am2,0.85,s),s,!1,!1,s)}}
+return A.dP(s,s,new A.zM(A.ci(!0,A.aX(A.c([B.ezw,new A.vE("assets/logo/"+this.gb5().ai($.l7(),t.RY).c.a+".webp",168,!0,s),B.ezb,A.x("BuzzYou",s,s,s,s,s,s,A.H(a).ok.a,s,s,s),B.dG,A.x($.m().gaqa(),s,s,s,s,s,s,A.H(a).ok.y.bb(r.x),s,s,s),B.ezx,new A.ay(84,s,A.le(A.bx(2),A.f6(this.gWv(),new A.caO(this,r),s),B.aL),s),B.eQ,A.x($.m().arw(B.c.aE("3.0.7",0,3)),s,s,s,s,s,s,A.H(a).ok.Q.bb(r.y),s,s,s),B.FD],t.p),B.m,B.l,B.u,0,B.x),!0,B.y,!0,!0),B.am2,0.85,s),s,!1,!1,s)}}
 A.caO.prototype={
 $2(a,b){var s,r=this.a.gWv().x
 r===$&&A.b()
@@ -98738,7 +98738,7 @@ m=A
 l=A
 k=t.f
 s=3
-return A.d(p.a.dN("support_send_message",A.W(["p_body",a,"p_category",d,"p_attachment_path",c,"p_attachment_mime",b,"p_app_version","3.0.5","p_app_build",44,"p_platform","web"],o,n),n),$async$xS)
+return A.d(p.a.dN("support_send_message",A.W(["p_body",a,"p_category",d,"p_attachment_path",c,"p_attachment_mime",b,"p_app_version","3.0.7","p_app_build",46,"p_platform","web"],o,n),n),$async$xS)
 case 3:q=m.cqY(l.eO(k.a(f),o,n),!1)
 s=1
 break
@@ -101867,8 +101867,8 @@ break}if(A.f5(p.a.a.h(0,"dev_verbose"))===!0)A.oU().$1("Client diagnostic: "+A.t
 n=n.b
 m=t.z
 o=A.d3(a,t.N,m)
-J.ib(o,"p_app_version","3.0.5")
-J.ib(o,"p_build",44)
+J.ib(o,"p_app_version","3.0.7")
+J.ib(o,"p_build",46)
 J.ib(o,"p_platform","web")
 s=3
 return A.d(n.dN("log_client_error",o,m),$async$$1)
